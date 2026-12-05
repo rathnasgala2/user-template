@@ -111,10 +111,6 @@ tell you exactly what to change.
 - **GitHub Pages** (the default): there is nothing extra to set up. Galascribe
   configures this repository for GitHub Pages when you select the destination;
   publishing then builds and deploys the site.
-- **DigitalOcean Spaces**: not offered yet. If you see references to it in
-  this repository's files, they are not active for you — Galascribe will
-  tell you when this destination becomes available and what you'd need to
-  set up for it.
 
 ## If something looks broken
 
