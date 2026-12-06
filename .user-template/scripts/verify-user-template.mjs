@@ -250,7 +250,7 @@ async function main() {
       lock.schemas.version === "3.61.0" &&
       lock.schemas.compatibleWith === "^3.0.0" &&
       lock.template.package === "@rathnasgala2/template" &&
-      lock.template.version === "4.26.0" &&
+      lock.template.version === "4.27.0" &&
       lock.template.contractVersion === "4.1.0" &&
       lock.template.compatibleWith === "^4.0.0" &&
       lock.theme.package === "@rathnasgala2/theme-default" &&
@@ -319,10 +319,10 @@ async function main() {
     ),
   );
   report(
-    "lock selects exactly GitHub Pages adapter 0.1.3",
+    "lock selects exactly GitHub Pages adapter 0.1.4",
     selectedAdapters.length === 1 &&
       selectedAdapters[0].package === "@rathnasgala2/adapter-github-pages" &&
-      selectedAdapters[0].version === "0.1.3",
+      selectedAdapters[0].version === "0.1.4",
     JSON.stringify(selectedAdapters),
   );
 
