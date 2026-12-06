@@ -18,15 +18,5 @@ extensions: {}
 
 PLACEHOLDER-SITE-TITLE is written by PLACEHOLDER-AUTHOR-NAME.
 
-This publication is a place for considered work: finished essays, useful field
-notes, and the ideas that become clearer through writing.
-
-## Editorial principles
-
-- Prefer evidence to certainty.
-- Make the useful detail easy to find.
-- Revise in public when the facts change.
-- Keep ownership of the archive and its history.
-
 It is created and published with Galascribe, while its Markdown content and
 publication settings remain in this repository.
