@@ -150,7 +150,7 @@ that non-registry provenance and must not be rewritten to npm URLs without a
 separate registry-release decision.
 
 The reusable-workflow caller pins immutable Publish generation-4 release commit
-`df689aa1183c3ff4630e6c6a7e8f5268961bef2c` in both fields. Never replace it
+`3a98db56ba84df80fa9435a91157da9fd1b11816` in both fields. Never replace it
 with a mutable branch or an invented SHA.
 
 ## Verifying
