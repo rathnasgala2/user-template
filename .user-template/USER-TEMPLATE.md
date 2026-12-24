@@ -138,10 +138,10 @@ There is no `resolve` command in `publish-action`; its CLI exposes `validate`,
 workspace packages with `npm pack --ignore-scripts`, and every recorded SHA-256
 is the digest of the resulting local tarball. No zero or invented integrity is
 used. Its schema/template/theme selection is
-`@rathnasgala2/schemas@3.72.0`, `@rathnasgala2/template@4.33.1`, and
+`@rathnasgala2/schemas@3.72.0`, `@rathnasgala2/template@4.33.2`, and
 `@rathnasgala2/theme-default@4.2.1`.
 
-**SOURCE-ONLY DELIVERY:** schema 3.72.0, template 4.33.1, Default 4.2.1, and the
+**SOURCE-ONLY DELIVERY:** schema 3.72.0, template 4.33.2, Default 4.2.1, and the
 publish action are bound to byte-reproducible local tarballs. The publish action
 vendors and verifies the complete generation-4 toolchain before installation,
 so this delivery does not require or perform npm publication. The
@@ -150,7 +150,7 @@ that non-registry provenance and must not be rewritten to npm URLs without a
 separate registry-release decision.
 
 The reusable-workflow caller pins immutable Publish generation-4 release commit
-`ad0498afe3c8a5fcee8f0308041b960dae0b11f4` in both fields. Never replace it
+`bd8f8dde2bbb87428da90e89ecfebb0b7695e886` in both fields. Never replace it
 with a mutable branch or an invented SHA.
 
 ## Verifying
