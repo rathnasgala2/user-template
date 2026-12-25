@@ -250,7 +250,7 @@ async function main() {
       lock.schemas.version === "3.72.0" &&
       lock.schemas.compatibleWith === "^3.0.0" &&
       lock.template.package === "@rathnasgala2/template" &&
-      lock.template.version === "4.33.3" &&
+      lock.template.version === "4.33.4" &&
       lock.template.contractVersion === "4.1.0" &&
       lock.template.compatibleWith === "^4.0.0" &&
       lock.theme.package === "@rathnasgala2/theme-default" &&
